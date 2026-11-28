@@ -7146,5 +7146,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-11-28T22:32:30",
+    "source": "local (fallback)",
+    "theme": "confidence",
+    "intro": "the “i feel like i’m failing at being me” checklist",
+    "items": [
+      "did you show up even when you didn’t feel like it",
+      "are you waiting to feel ready before you start",
+      "have you done one thing you said you’d do today",
+      "are you confusing confidence with being perfect",
+      "have you stood up straight and faked it a little",
+      "is your self talk something you’d say to a friend",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
