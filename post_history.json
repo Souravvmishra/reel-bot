@@ -7194,5 +7194,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-11-29T22:47:01",
+    "source": "local (fallback)",
+    "theme": "screens",
+    "intro": "your eyes are dry and your thumb won’t stop. here’s a checklist",
+    "items": [
+      "have you looked at something that isn’t a screen since you woke up",
+      "have you watched one full video without skipping ahead",
+      "is your brain full of other people’s opinions right now",
+      "when did you last sit with your own thoughts, no podcast, no music",
+      "is your thumb developing a scroll callus",
+      "how many hours of screen time did you actually clock today",
+      "did you check your phone out of boredom or out of need",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
