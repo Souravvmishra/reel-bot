@@ -7170,5 +7170,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-11-29T12:23:45",
+    "source": "local (fallback)",
+    "theme": "body",
+    "intro": "the “i’m 25 and my back is 80” checklist",
+    "items": [
+      "when did you last move your body without a screen in front of it",
+      "have you looked at something more than two feet from your face today",
+      "is your body trying to tell you something you’re ignoring",
+      "is your neck doing that phone-tilt thing",
+      "are you sitting like a shrimp right now",
+      "have you unclenched your jaw (you’re welcome)",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
