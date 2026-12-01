@@ -7243,5 +7243,28 @@
       "stressrelief",
       "bodytension"
     ]
+  },
+  {
+    "ts": "2026-12-01T07:07:33",
+    "source": "local (fallback)",
+    "theme": "room",
+    "intro": "the “my space is a disaster” checklist",
+    "items": [
+      "are there more cups in your room than in your kitchen",
+      "when did you last vacuum (ever)",
+      "has that pile of laundry become furniture",
+      "when did you last change your sheets",
+      "do you have 47 empty water bottles on your nightstand",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
