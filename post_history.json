@@ -7219,5 +7219,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-01T00:45:42",
+    "source": "gemini (gemini-3.5-flash)",
+    "theme": "anxiety",
+    "intro": "if your chest is squeezed tighter than an overpacked duffel bag, here’s your checklist",
+    "items": [
+      "are you tapping your sternum to see why it feels so heavy",
+      "did one bad thought turn your chest into a hard little knot",
+      "are you curling your front inward like a turtle hiding from bad vibes",
+      "does it feel like a tight band is wrapped around your upper ribs",
+      "can you put a hand on your heart and let your chest soften for a second",
+      "send this to the friend whose chest tightens up the second life gets stressful",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "chesttightness",
+      "anxietyrelief",
+      "stressrelief",
+      "bodytension"
+    ]
   }
 ]
