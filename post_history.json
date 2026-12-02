@@ -7266,5 +7266,28 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-02T09:53:35",
+    "source": "local (fallback)",
+    "theme": "psychology",
+    "intro": "the “i diagnosed myself with everything” checklist",
+    "items": [
+      "is your personality a list of online diagnoses",
+      "is your brain just tired, not broken",
+      "have you labeled a normal feeling as a disorder",
+      "have you slept or are you analyzing on empty",
+      "are you using therapy words as weapons on yourself",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
