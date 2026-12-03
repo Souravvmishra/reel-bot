@@ -7313,5 +7313,28 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-03T18:19:29",
+    "source": "local (fallback)",
+    "theme": "work",
+    "intro": "a quick “why am i dreading monday” checklist",
+    "items": [
+      "have you done the one task you keep avoiding all week",
+      "do you remember why you took this job",
+      "have you logged off today or are you ‘just checking’",
+      "are you answering emails at 11pm",
+      "is your to-do list 47 items long (that’s not a list, that’s a threat)",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
