@@ -7289,5 +7289,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-03T14:15:44",
+    "source": "local (fallback)",
+    "theme": "brain",
+    "intro": "a quick “why do i feel off” checklist",
+    "items": [
+      "would you say this out loud to your best friend",
+      "have you taken five slow breaths",
+      "what’s one thing you know is actually true",
+      "is your brain replaying something from 2016",
+      "have you written the thought down so it stops looping",
+      "is it 2am (go to sleep, nothing good happens after 2am)",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
