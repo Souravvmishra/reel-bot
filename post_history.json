@@ -7336,5 +7336,28 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-04T04:41:56",
+    "source": "local (fallback)",
+    "theme": "screens",
+    "intro": "a quick “why do i feel like a zombie” checklist",
+    "items": [
+      "have you watched one full video without skipping ahead",
+      "is your thumb developing a scroll callus",
+      "when did you last sit with your own thoughts, no podcast, no music",
+      "did you check your phone out of boredom or out of need",
+      "how many hours of screen time did you actually clock today",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
