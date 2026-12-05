@@ -7407,5 +7407,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-05T12:27:12",
+    "source": "gemini (gemini-3.5-flash)",
+    "theme": "gym",
+    "intro": "wore your workout clothes all day just to lie on the couch? here’s your checklist",
+    "items": [
+      "have you spent 30 minutes looking for a water bottle just to give up",
+      "did you sit in the gym parking lot for half an hour scrolling on your phone",
+      "are you waiting for next monday like it’s going to fix everything",
+      "did you buy a new gym outfit hoping it would lift the weights for you",
+      "has your gym bag been sitting by the front door for a week untouched",
+      "send this to your gym buddy who also skipped their workout today",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "gymmotivation",
+      "gymhumor",
+      "fitnessmemes",
+      "gymslump",
+      "workoutstruggles"
+    ]
   }
 ]
