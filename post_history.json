@@ -7575,5 +7575,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-08T14:47:13",
+    "source": "gemini (gemini-3.5-flash)",
+    "theme": "psychology",
+    "intro": "if you’re awake at 2am convincing yourself a tiny thumb cramp is a rare tropical disease, here’s your checklist",
+    "items": [
+      "did you just spend two hours reading old forum posts to diagnose yourself",
+      "are you treating a random muscle twitch like a huge medical mystery",
+      "did you read three symptoms online and decide you have two weeks left",
+      "have you trusted an internet quiz more than a real doctor",
+      "are you diagnosing your entire life based on short online videos",
+      "send this to the friend who has 40 medical search tabs open right now",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "healthanxiety",
+      "overthinking",
+      "webmd",
+      "nightowl"
+    ]
   }
 ]
