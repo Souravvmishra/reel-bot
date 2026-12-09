@@ -7624,5 +7624,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-09T17:12:33",
+    "source": "local (fallback)",
+    "theme": "brain",
+    "intro": "a quick “why can’t my brain shut up” checklist",
+    "items": [
+      "have you taken five slow breaths",
+      "is your brain replaying something from 2016",
+      "would you say this out loud to your best friend",
+      "is it 2am (go to sleep, nothing good happens after 2am)",
+      "are you trying to solve a problem that hasn’t happened",
+      "have you eaten today (hungry thoughts aren’t real thoughts)",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
