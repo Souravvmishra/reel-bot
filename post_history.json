@@ -7648,5 +7648,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-10T02:02:16",
+    "source": "gemini (gemini-3.5-flash)",
+    "theme": "gym",
+    "intro": "if your pre-workout powder turned into a solid brick from sitting untouched, this is your checklist",
+    "items": [
+      "did you buy brand new gym shoes just to wear them to get iced coffee",
+      "are you paying for a gym pass every month just to feel guilty",
+      "did you drive to the gym parking lot, look at the door, and drive straight home",
+      "is your fancy workout bottle just sitting on your desk collecting dust",
+      "have you been telling yourself that walking up stairs counts as leg day",
+      "send this to the friend who hasn’t seen the inside of a gym all month",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "gymhumor",
+      "fitnessrut",
+      "gymmotivation",
+      "workoutstruggle"
+    ]
   }
 ]
