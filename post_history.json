@@ -7696,5 +7696,29 @@
       "stretches",
       "relatable"
     ]
+  },
+  {
+    "ts": "2026-12-11T05:02:54",
+    "source": "gemini (gemini-3.5-flash)",
+    "theme": "procrastination",
+    "intro": "if you’ve been staring at a blank page so long your laptop went to sleep three times, here’s your stuck at step zero checklist",
+    "items": [
+      "are you treating the very first step like a giant mountain",
+      "have you spent more energy avoiding the task than it would take to do it",
+      "can you just open the app or grab the item and stop right there",
+      "are you waiting for a sudden wave of motivation that isn’t coming",
+      "what if you just try it for two quick minutes and then give up",
+      "send this to someone who’s been staring at the exact same task all day",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "procrastination",
+      "taskparalysis",
+      "gettingstarted",
+      "overthinking"
+    ]
   }
 ]
