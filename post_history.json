@@ -7745,5 +7745,28 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-11T19:58:45",
+    "source": "local (fallback)",
+    "theme": "money",
+    "intro": "if your bank app greets you with a sigh, here’s your checklist",
+    "items": [
+      "is your anxiety actually just your credit card",
+      "how many subscriptions are silently draining you every month",
+      "have you checked your balance (be brave)",
+      "did you buy a coffee when there’s coffee at home",
+      "did you buy something you didn’t need this week",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
