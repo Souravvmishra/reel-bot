@@ -7793,5 +7793,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-12T08:18:13",
+    "source": "local (fallback)",
+    "theme": "sleep",
+    "intro": "a quick “why am i tired at 3pm” checklist",
+    "items": [
+      "what time did you actually go to bed (be honest)",
+      "did you scroll for ‘five minutes’ at midnight (it was two hours)",
+      "did you sleep or just lie in the dark with your phone",
+      "did you wake up to an alarm or to dread",
+      "is your room too bright, too hot, or too loud",
+      "have you had caffeine after 2pm",
+      "are you running on 5 hours and spite",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
