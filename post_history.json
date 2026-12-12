@@ -7818,5 +7818,29 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-12T18:46:33",
+    "source": "local (fallback)",
+    "theme": "eating",
+    "intro": "if your last meal was a coffee and a prayer, here’s your checklist",
+    "items": [
+      "are you running on sugar and vibes",
+      "have you drunk any water today (that ‘headache’ is thirst)",
+      "is your diet 80 percent caffeine",
+      "have you eaten at a table or standing over the sink",
+      "when did you last eat something with actual nutrients",
+      "are you hangry and blaming your friends",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
