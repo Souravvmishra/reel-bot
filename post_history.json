@@ -7867,5 +7867,28 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-13T18:15:17",
+    "source": "local (fallback)",
+    "theme": "anxiety",
+    "intro": "a quick “why is my heart racing for no reason” checklist",
+    "items": [
+      "have you eaten or had water in the last six hours",
+      "have you named what you’re scared of, out loud",
+      "have you had way too much caffeine",
+      "have you taken ten slow breaths, like actually slow",
+      "is your body telling you to slow down",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
