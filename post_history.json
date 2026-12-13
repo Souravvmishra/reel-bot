@@ -7842,5 +7842,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-13T03:38:19",
+    "source": "local (fallback)",
+    "theme": "philosophy",
+    "intro": "if it’s 3am and you’re asking why anything exists, here’s a checklist",
+    "items": [
+      "is this a real question or a 3am question",
+      "have you done one small real thing today",
+      "have you talked to a person instead of a concept",
+      "are you trying to solve everything at once again",
+      "have you eaten today (deep thoughts are hungry thoughts)",
+      "is your meaning of life just a nap away",
+      "are you tired (all philosophy hits harder when tired)",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
