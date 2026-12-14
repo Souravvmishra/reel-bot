@@ -7890,5 +7890,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-14T03:00:41",
+    "source": "local (fallback)",
+    "theme": "psychology",
+    "intro": "a quick “why am i psychoanalyzing myself at 2am” checklist",
+    "items": [
+      "have you labeled a normal feeling as a disorder",
+      "are you overthinking a text (it was fine)",
+      "have you actually asked a real professional",
+      "have you read one article and now you’re a doctor",
+      "is your personality a list of online diagnoses",
+      "are you using therapy words as weapons on yourself",
+      "have you slept or are you analyzing on empty",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
