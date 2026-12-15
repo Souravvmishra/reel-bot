@@ -7940,5 +7940,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-15T09:15:21",
+    "source": "local (fallback)",
+    "theme": "social",
+    "intro": "the “i have no plans and it’s saturday” checklist",
+    "items": [
+      "are you waiting for someone else to plan it",
+      "is your weekend calendar just your couch",
+      "have you said yes to anything this month",
+      "is your ‘i’m busy’ actually ‘i’m scared’",
+      "are you still texting back within 24 hours",
+      "have you made the first move or always waited",
+      "when did you last laugh out loud with a person",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
