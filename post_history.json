@@ -7989,5 +7989,30 @@
       "checkinyourself",
       "dailyreminder"
     ]
+  },
+  {
+    "ts": "2026-12-16T05:26:37",
+    "source": "local (fallback)",
+    "theme": "sleep",
+    "intro": "if your bed is a warm jail cell you can’t escape, here’s your checklist",
+    "items": [
+      "is your sleep schedule a suggestion",
+      "what time did you actually go to bed (be honest)",
+      "did you sleep or just lie in the dark with your phone",
+      "is your room too bright, too hot, or too loud",
+      "have you been awake since 4am thinking about that thing",
+      "did you wake up to an alarm or to dread",
+      "have you napped today and regretted it right away",
+      "send this to the friend who needs to see it",
+      "etc"
+    ],
+    "hashtags": [
+      "checklist",
+      "selfcare",
+      "mentalhealth",
+      "relatable",
+      "checkinyourself",
+      "dailyreminder"
+    ]
   }
 ]
